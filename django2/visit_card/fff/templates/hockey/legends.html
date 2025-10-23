@@ -1,0 +1,15 @@
+{% extends "hockey/base.html" %}
+{% block content %}
+  <div class="card">
+    <h2>{{ subtitle }}</h2>
+    <P>Легенды хоккея: Александр Овечкин, Вадим Шипачёв, Никита Гусев, Андрей Стась, Никита Нестеров, Артемий Панарин.</P>
+    <div>
+      {% for p in players %}
+        <div class="card">
+          <strong>{{ p.name }}</strong><br>
+          <span>{{ p.fact }}</span>
+        </div>
+      {% endfor %}
+    </div>
+  </div>
+{% endblock %}

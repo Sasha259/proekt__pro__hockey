@@ -1,0 +1,23 @@
+/* Хоккейный стиль для сайта из 3 страниц */
+:root{
+  --bg:#0b0f1a; --panel:#111827; --muted:#9aa6b2; --primary:#4fc3f7; --accent:#00e5ff; --danger:#ef5350;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;font-family:Segoe UI,Roboto,Arial,sans-serif;background:linear-gradient(180deg,#0b0f1a 0%,#0e1625 100%);color:#e6edf3}
+.header{background:#0d1b2a;border-bottom:1px solid #1f2a3a}
+.header .container{max-width:1080px;margin:0 auto;padding:16px 20px;display:flex;align-items:center;justify-content:space-between}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;color:#e6edf3;text-decoration:none}
+.logo .puck{width:10px;height:10px;border-radius:50%;background:var(--accent);box-shadow:0 0 12px var(--accent)}
+nav a{color:#c7d1db;text-decoration:none;margin-right:14px;padding:6px 10px;border-radius:6px;transition:all .2s}
+nav a:hover{background:#1b2a41;color:#fff}
+.active{background:#1b2a41;color:#fff}
+.main{max-width:1080px;margin:24px auto;padding:0 20px}
+.card{background:#111827;border:1px solid #1f2937;border-radius:12px;padding:18px 20px;margin-bottom:18px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.card h2{margin:0 0 8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px}
+.badge{display:inline-block;background:#0e7490;color:#e0fbff;padding:4px 8px;border-radius:999px;font-size:12px;margin-right:6px}
+.footer{color:#9aa6b2;text-align:center;padding:20px}
+.small{color:var(--muted);font-size:13px}
+hr{border:none;border-top:1px solid #1f2937;margin:14px 0}
+ul{padding-left:18px}

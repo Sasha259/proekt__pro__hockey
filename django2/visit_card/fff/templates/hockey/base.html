@@ -1,0 +1,31 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <title>{{ title|default:"Хоккей" }}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="{% static 'fff/styles.css' %}">
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <a class="logo" href="/">
+        <span class="puck"></span>
+        Хоккей
+      </a>
+      <nav>
+        <a href="/" class="{% if request.resolver_match.url_name == 'home' %}active{% endif %}">Главная</a>
+        <a href="{% url 'teams' %}" class="{% if request.resolver_match.url_name == 'teams' %}active{% endif %}">Команды и лиги</a>
+        <a href="/legends" class="{% if request.resolver_match.url_name == 'legends' %}active{% endif %}">Легенды</a>
+      </nav>
+    </div>
+  </header>
+  <main class="main">
+    {% block content %}{% endblock %}
+  </main>
+  <footer class="footer">
+    <div class="small">© 2025 Хоккей. Учебный сайт.</div>
+  </footer>
+</body>
+</html>
